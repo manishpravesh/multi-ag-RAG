@@ -1,0 +1,40 @@
+# FastAPI and server dependencies
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+
+# Core RAG dependencies
+google-genai
+langchain
+langchain-community
+langchain-chroma
+chromadb
+requests
+jinja2
+numpy
+python-dotenv
+sentence-transformers
+
+# Document processing
+PyPDF2
+python-docx
+docx2txt
+unstructured[all-docs]
+pillow
+pytesseract
+openpyxl
+python-pptx
+
+# Additional utilities
+aiofiles
+httpx
+tenacity
+rank-bm25
+boto3
+
+# Development dependencies
+ruff
+pyright
+pre-commit
