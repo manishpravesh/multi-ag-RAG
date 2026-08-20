@@ -12,8 +12,7 @@
 ### Document Q&A Interface
 ![Q&A Interface](img/question_answer.png)
 
-### Fullview AI Analysis
-![Fullview AI](img/fullview-ai.png)
+
 
 ## 🚀 Quick Start
 
